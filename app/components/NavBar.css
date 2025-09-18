@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+
+.work-sans {
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+*{
+    font-family: "Work Sans", sans-serif;
+}
+
+@layer components {
+    .navbar-logo{
+        @apply h-auto
+        max-sm:w-[8rem] sm:w-[8rem] lg:w-[14rem]
+        max-sm:mb-[8px] sm:mb-[8px] lg:mb-[16px]
+        ;
+    }
+    .navbar-text{
+        @apply font-bold md:text-2xl lg:text-3xl
+        max-sm:hidden sm:hidden md:block
+        ;
+    }
+    .user-img{
+        @apply rounded-full
+        max-sm:w-[2.3rem] sm:w-[2.3rem] lg:w-[3.5rem];
+    }
+    .btn-icon{
+        @apply max-sm:w-5 sm:w-5 lg:w-7;
+    }
+    .btn-text{
+        @apply inline font-medium
+        max-sm:text-[0.8rem] sm:text-[0.8rem] lg:text-[1.1rem];
+    }
+    .create-post-btn{
+        @apply inline font-medium cursor-pointer
+        max-sm:text-[1rem] sm:text-[1rem] lg:text-[1.5rem];
+    }
+}
